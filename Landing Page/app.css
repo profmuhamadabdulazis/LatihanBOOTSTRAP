@@ -1,0 +1,198 @@
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    padding-top: 80px;
+}
+
+.custom-navbar {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.7) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    padding: 18px 0;
+    transition: all 0.35s ease;
+}
+
+.custom-navbar.shrink {
+    background: rgba(255, 255, 255, 0.95) !important;
+    padding: 6px 0;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+}
+
+.navbar-brand img {
+    height: 45px;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.custom-link {
+    font-weight: 500;
+    position: relative;
+    padding: 8px 12px;
+    margin-left: 8px;
+    transition: 0.3s ease;
+    color: #333 !important;
+}
+
+.custom-link:hover {
+    color: #00b4d8 !important;
+}
+
+.custom-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: #00b4d8;
+    transition: width 0.3s ease;
+}
+
+.custom-link:hover::after {
+    width: 100%;
+}
+
+.background-header {
+    background-image: url("image/banner1.png");
+    background-color: #fafbfc;
+    height: 400px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+.jumbotron {
+    text-shadow: #000 2px 2px;
+}
+
+.display-3 {
+    font-family: "Ultra", serif;
+    font-weight: 400;
+}
+
+.lead {
+    font-family: "Noto Serif", sans-serif;
+    font-weight: 400;
+}
+
+.btn {
+    font-family: "Luckiest Guy", cursive;
+    font-weight: 400;
+}
+
+.service-style {
+    margin-top: 20px;
+}
+
+.text-green {
+    color: #0b9b6b;
+}
+
+.col-12 h2 {
+    font-family: "Noto Serif Old Uyghur", serif;
+    font-weight: 400;
+}
+
+.mt-4 {
+    font-family: "Zain", sans-serif;
+    font-weight: 700;
+}
+
+.fs-6 {
+    font-family: "Comic Relief", system-ui;
+    font-weight: 400;
+}
+
+h2:before,
+h2:after {
+    background-color: #0b9b6b;
+    content: "";
+    display: inline-block;
+    height: 1px;
+    position: relative;
+    vertical-align: middle;
+    width: 50%;
+}
+
+h2::before {
+    right: 0.5em;
+    margin-left: -50%;
+}
+
+h2::after {
+    left: 0.5em;
+    margin-right: -50%;
+}
+
+.button-sekunder {
+    background-color: transparent;
+    border-color: #dbdbdb;
+    color: #0b9b6b;
+}
+
+.button-sekunder:hover {
+    background-color: #0b9b6b;
+    border-color: #dbdbdb;
+    color: #fff;
+}
+
+.card-title {
+    font-family: "Caveat Brush", cursive;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.card-text {
+    font-family: "Geo", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.cover {
+    background: no-repeat center/cover;
+}
+
+.col-12 h3 {
+  font-family: "Source Serif 4", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.p p {
+  font-family: "Alumni Sans Pinstripe", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.h2 h2 {
+    font-family: "Sigmar One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.h2 p {
+    font-family: "Inconsolata", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+.pf p {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}

@@ -1,0 +1,69 @@
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    padding-top: 80px;
+}
+
+.custom-navbar {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.7) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    padding: 18px 0;
+    transition: all 0.35s ease;
+}
+
+.custom-navbar.shrink {
+    background: rgba(255, 255, 255, 0.95) !important;
+    padding: 6px 0;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+}
+
+.navbar-brand img {
+    height: 45px;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.custom-link {
+    font-weight: 500;
+    position: relative;
+    padding: 8px 12px;
+    margin-left: 8px;
+    transition: 0.3s ease;
+    color: #333 !important;
+}
+
+.custom-link:hover {
+    color: #00b4d8 !important;
+}
+
+.custom-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: #00b4d8;
+    transition: width 0.3s ease;
+}
+
+.custom-link:hover::after {
+    width: 100%;
+}
+
+.pf p {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
